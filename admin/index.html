@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Dashboard — Chittagong Rural Eye Hospital &amp; Phaco Center</title>
+<meta name="description" content="Admin dashboard. Backend not connected; authentication not activated.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#071a33">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+<a class="skip-link" href="#adminMain">Skip to dashboard content</a>
+<div class="phase-bar" role="note"><strong>Admin Dashboard</strong> — Backend Not Connected · Authentication Not Activated · No real patient data</div>
+<div class="admin-shell">
+  <aside class="admin-side">
+    <h1>Hospital Admin</h1>
+    <p style="color:#9fc6bd;font-size:.9rem">Chittagong Rural Eye Hospital &amp; Phaco Center</p>
+    <p style="color:#fff;font-weight:700;font-size:.95rem" lang="bn">চট্টগ্রাম গ্রামীণ চক্ষু হাসপাতাল এন্ড ফ্যাকো সেন্টার</p>
+    <span class="badge badge-pending">Backend Not Connected</span>
+    <nav aria-label="Admin navigation">
+      <ul class="admin-nav">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#appointments">Appointments</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#schedules">Schedules</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#content">Website Content</a></li>
+        <li><a href="#inquiries">Inquiries</a></li>
+        <li><a href="#profile">Admin Profile</a></li>
+        <li><a href="#security">Settings</a></li>
+        <li><a href="../index.html">← Public Website</a></li>
+      </ul>
+    </nav>
+    <p style="font-size:.85rem;margin-top:26px">Developed by <strong style="color:#fff">DARK IBRAHIM</strong><br>Website Developer · Cyber Security Expert &amp; Bug Hunter</p>
+  </aside>
+
+  <main class="admin-main" id="adminMain">
+    <section id="overview" aria-labelledby="overview-title">
+      <p class="eyebrow">Dashboard Overview</p>
+      <h2 id="overview-title">Overview</h2>
+      <div class="notice notice-amber"><strong>Authentication Not Activated.</strong> This page is a structure prototype only. Real login, roles and data require the separate secure backend described in the project plan.</div>
+      <div class="stat-grid">
+        <div class="stat"><div class="num">—</div><div class="lbl">Appointment requests</div><span class="badge badge-pending">WhatsApp workflow, no dashboard inbox</span></div>
+        <div class="stat"><div class="num">5</div><div class="lbl">Active doctors in directory</div><span class="badge badge-teal">Approved list</span></div>
+        <div class="stat"><div class="num">1</div><div class="lbl">Hospital advisor</div><span class="badge badge-pending">Advisor profile</span></div>
+        <div class="stat"><div class="num">4</div><div class="lbl">Service categories on website</div><span class="badge badge-pending">Details need owner confirmation</span></div>
+        <div class="stat"><div class="num">—</div><div class="lbl">New inquiries</div><span class="badge badge-pending">Backend Not Connected</span></div>
+      </div>
+    </section>
+
+    <section id="appointments" aria-labelledby="appointments-title">
+      <h2 id="appointments-title">Appointment Management</h2>
+      <div class="empty-state"><h3>Appointment requests go to hospital WhatsApp</h3><p>The public form opens WhatsApp with a prepared message for the patient to send. Requests do not appear in this dashboard; a dashboard inbox would need the secure backend.</p><span class="badge badge-pending">Backend Not Connected</span></div>
+    </section>
+
+    <section id="doctors" aria-labelledby="doctors-title">
+      <h2 id="doctors-title">Doctor Management</h2>
+      <div class="card">
+        <p><strong>Backend not connected.</strong> The directory holds <strong>5 active doctor profiles</strong> and <strong>1 hospital advisor profile</strong>. These counts come from the website data file, not a live database.</p>
+        <h3>Editable profile fields</h3>
+        <ul class="admin-field-list">
+          <li><strong>name_bn</strong> — Bengali name</li>
+          <li><strong>qualifications_bn</strong> — qualification lines</li>
+          <li><strong>affiliation_bn</strong> — institution</li>
+          <li><strong>bmdc_bn</strong> — BMDC registration</li>
+          <li><strong>role_bn / hospital_bn</strong> — role and hospital line</li>
+          <li><strong>schedules_bn</strong> — chamber schedule lines</li>
+          <li><strong>section</strong> — doctor or advisor</li>
+          <li><strong>status</strong> — active or inactive</li>
+          <li><strong>photo / photoStatus</strong> — official photo + consent</li>
+          <li><strong>source / verificationNote</strong> — audit trail</li>
+        </ul>
+        <h3>Planned workflow (backend required)</h3>
+        <ol>
+          <li>Add a profile as inactive, with source and verification note.</li>
+          <li>Edit fields; preview exactly what will be published.</li>
+          <li>Activate only after hospital confirmation — activation publishes the profile.</li>
+          <li>Deactivate to unpublish immediately while keeping the record for audit.</li>
+        </ol>
+        <div class="admin-actions" aria-label="Doctor actions, disabled until backend is connected">
+          <button class="btn btn-outline" type="button" disabled title="Backend not connected">Add Doctor</button>
+          <button class="btn btn-outline" type="button" disabled title="Backend not connected">Edit Profile</button>
+          <button class="btn btn-outline" type="button" disabled title="Backend not connected">Activate</button>
+          <button class="btn btn-outline" type="button" disabled title="Backend not connected">Deactivate</button>
+        </div>
+        <p style="margin-top:14px"><span class="badge badge-pending">Backend Not Connected — nothing can be saved here yet</span></p>
+      </div>
+    </section>
+
+    <section id="schedules" aria-labelledby="schedules-title">
+      <h2 id="schedules-title">Schedule Management</h2>
+      <div class="card">
+        <p><strong>Backend not connected.</strong> Schedules for the 5 active doctors use approved hospital information. One active doctor (<span lang="bn">ডাঃ ওমর ফারুক</span>) has no confirmed schedule yet, so none is published for him.</p>
+        <ul class="admin-field-list">
+          <li><strong>doctorId</strong> — linked doctor profile</li>
+          <li><strong>schedules_bn</strong> — exact day/time lines</li>
+          <li><strong>status</strong> — active or pending-confirmation</li>
+          <li><strong>source</strong> — approved hospital information</li>
+        </ul>
+        <div class="admin-actions" aria-label="Schedule actions, disabled until backend is connected">
+          <button class="btn btn-outline" type="button" disabled title="Backend not connected">Add Schedule</button>
+          <button class="btn btn-outline" type="button" disabled title="Backend not connected">Edit Schedule</button>
+        </div>
+        <p style="margin-top:14px"><span class="badge badge-pending">Backend Not Connected — nothing can be saved here yet</span></p>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Services Management</h2>
+      <div class="empty-state"><h3>Four service categories and an operation list on the website</h3><p>Eye examination, Phaco Center, operation theatre, and the glasses and medicine section are shown with neutral copy, plus the Bengali operation and service list supplied 2026-12-15 (8 operations and eye power test, no prices or claims). Detailed descriptions need hospital-owner confirmation.</p><span class="badge badge-pending">Owner confirmation needed</span></div>
+    </section>
+
+    <section id="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Gallery Management</h2>
+      <div class="empty-state"><h3>16 gallery items on the website</h3><p>Hospital photos, the building image and the CGCH logo are shown. Final documented patient and staff consent confirmation is still needed before production launch.</p><span class="badge badge-pending">Consent confirmation needed</span></div>
+    </section>
+
+    <section id="content" aria-labelledby="content-title">
+      <h2 id="content-title">Website Content</h2>
+      <div class="empty-state"><h3>Content editing not connected</h3><p>Hospital information, FAQ and page content editing requires the secure backend and authorized staff accounts.</p><span class="badge badge-pending">Backend Not Connected</span></div>
+    </section>
+
+    <section id="inquiries" aria-labelledby="inquiries-title">
+      <h2 id="inquiries-title">Inquiry Management</h2>
+      <div class="empty-state"><h3>No inquiries</h3><p>Patient inquiries can be managed here once the backend is connected.</p><span class="badge badge-pending">Backend Not Connected</span></div>
+    </section>
+
+    <section id="profile" aria-labelledby="profile-title">
+      <h2 id="profile-title">Admin Profile</h2>
+      <div class="empty-state"><h3>No admin account exists yet</h3><p>Staff accounts will be created through the secure backend. No shared or hardcoded credentials are used.</p><span class="badge badge-pending">Authentication Not Activated</span></div>
+    </section>
+
+    <section id="security" aria-labelledby="security-title">
+      <h2 id="security-title">Settings</h2>
+      <div class="card">
+        <ul class="check-list">
+          <li><span><strong>Planned:</strong> individual staff accounts with role-based access (admin / editor / reception).</span></li>
+          <li><span><strong>Planned:</strong> strong password policy, session expiry and audit log on the backend.</span></li>
+          <li><span><strong>Planned:</strong> secrets kept in server environment variables — never in website code.</span></li>
+          <li><span><strong>Current state:</strong> authentication is not activated and this prototype stores no data.</span></li>
+        </ul>
+        <p style="margin-top:16px"><span class="badge badge-pending">Authentication Not Activated</span></p>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>
