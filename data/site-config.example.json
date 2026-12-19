@@ -1,0 +1,697 @@
+{
+  "_comment": "Phase 01 configurable data structure. Architecture only: the public page does not fetch this file, so file:// preview never breaks. Doctor directory added 2026-12-15 from the hospital poster supplied and approved by DARK IBRAHIM; final hospital confirmation still required before live launch.",
+  "appointment": {
+    "backendConnected": false,
+    "note": "Public form builds a WhatsApp message for the patient to review and send. Website stores nothing; appointment is confirmed only by hospital reply. Backend booking only after secure backend + hospital approval.",
+    "onlineBookingEnabled": false,
+    "whatsappRequestEnabled": true,
+    "whatsappUrl": "https://wa.me/8801618834235"
+  },
+  "contact": {
+    "facebookPage": "https://www.facebook.com/share/1CL6um2mdF/"
+  },
+  "developer": {
+    "facebook": "https://www.facebook.com/profile.php?id=61597188071401",
+    "logo": "assets/images/developer-dark-ibrahim-logo.png",
+    "name": "DARK IBRAHIM",
+    "roles": [
+      "Website Developer",
+      "Cyber Security Expert & Bug Hunter",
+      "Cyber Security Tools Developer"
+    ],
+    "telegram": "https://t.me/Hunter_1B4H14"
+  },
+  "diagnostics": [
+    {
+      "id": "autorefraction",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "অটোরিফ্র্যাকশন",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "spt",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "এসপিটি",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "iop",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "আইওপি",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "fdt",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "এফডিটি",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "rbs",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "আরবিএস",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "ns-wash",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "এন/এস ওয়াশ",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "schirmer-tear-test",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "শিরমার টিয়ার টেস্ট",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "fundoscopy",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "ফান্ডোস্কোপি",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "cyclorefraction",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "সাইক্লোরিফ্র্যাকশন",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "fb-removal",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "এফবি রিমুভাল",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "biometry",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "বায়োমেট্রি",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "cfp",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "সিএফপি",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "b-scan",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "বি-স্ক্যান",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "membrane-removal",
+      "published": true,
+      "source": "Diagnostic tests list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "মেমব্রেন রিমুভাল",
+      "verificationStatus": "supplied-by-md"
+    }
+  ],
+  "doctorDirectory": {
+    "activeDoctorCount": 5,
+    "advisorCount": 1,
+    "finalHospitalConfirmationRequiredBeforeLaunch": true,
+    "note": "Excluded doctor record removed 2026-12-15. Phone numbers and service claims visible on the poster are pending separate approval and are not published. Address supplied/approved in Phase 01 spec 2026-12-15.",
+    "source": "hospital poster supplied 2026-12-15"
+  },
+  "doctorSchema": {
+    "affiliation_bn": "string or null",
+    "bmdc_bn": "string or null",
+    "hospital_bn": "string or null",
+    "id": "string",
+    "name_bn": "string (poster/verified)",
+    "photo": "path or null (only official photo with consent)",
+    "photoStatus": "pending-official-photo-and-consent | ready",
+    "published": "boolean (true only when active and approved)",
+    "qualifications_bn": "array of strings",
+    "role_bn": "string or null",
+    "schedules_bn": "array of strings (exact poster wording)",
+    "section": "doctor | advisor",
+    "source": "string",
+    "status": "active | inactive",
+    "verificationNote": "string"
+  },
+  "doctors": [
+    {
+      "affiliation_bn": "সহকারী অধ্যাপক, লায়ন্স চক্ষু হসপিটাল চট্টগ্রাম",
+      "bmdc_bn": "বিএমডিসি রেজি: নং- এ-৭৪৭১৯",
+      "fellowship_bn": "ফেলো অকুলোপ্লাস্টি এবং অকুলার অনকোলজি",
+      "fellowship_institution_bn": "জাতীয় চক্ষু বিজ্ঞান ইন্সটিটিউট",
+      "hospital_bn": null,
+      "id": "rafayet-hossain",
+      "name_bn": "ডাঃ মোঃ রাফায়েত হোসেন",
+      "photo": "assets/images/doctors/dr-md-rafayet-hossain.jpg",
+      "photoStatus": "supplied-by-md-2026-12-15-final-consent-confirmation-before-live",
+      "published": true,
+      "qualifications_bn": [
+        "এমবিবিএস, এমএস (চক্ষু)"
+      ],
+      "role_bn": "সহকারী অধ্যাপক",
+      "scheduleStatus": "poster",
+      "schedules_bn": [
+        "প্রতি শুক্রবার সন্ধ্যা ৬টা থেকে রাত ৯টা পর্যন্ত।",
+        "মঙ্গলবার সন্ধ্যা ৬টা থেকে রাত ৯টা পর্যন্ত।"
+      ],
+      "section": "doctor",
+      "source": "hospital poster supplied 2026-12-15; updated profile supplied by MD 2026-12-15",
+      "status": "active",
+      "verificationNote": "Updated profile (সহকারী অধ্যাপক, লায়ন্স চক্ষু হসপিটাল চট্টগ্রাম; ফেলো অকুলোপ্লাস্টি এবং অকুলার অনকোলজি, জাতীয় চক্ষু বিজ্ঞান ইন্সটিটিউট) supplied by MD 2026-12-15; schedule unchanged."
+    },
+    {
+      "affiliation_bn": "চট্টগ্রাম মেডিকেল কলেজ ও হাসপাতাল",
+      "bmdc_bn": "বিএমডিসি রেজি: নং- এ-৬৯০৩৮",
+      "hospital_bn": null,
+      "id": "shafiqul-islam",
+      "name_bn": "ডাঃ মোঃ শফিকুল ইসলাম",
+      "photo": "assets/images/doctors/dr-md-shafiqul-islam.jpg",
+      "photoStatus": "supplied-by-md-2026-12-15-final-consent-confirmation-before-live",
+      "published": true,
+      "qualifications_bn": [
+        "এমবিবিএস, এমএস (চক্ষু)",
+        "বিসিএস (স্বাস্থ্য)"
+      ],
+      "role_bn": "কনসালট্যান্ট, ফটিকছড়ি চক্ষু হসপিটাল",
+      "scheduleStatus": "poster",
+      "schedules_bn": [
+        "প্রতি শুক্রবার সকাল ১০টা - দুপুর ২টা পর্যন্ত।",
+        "সোমবার সন্ধ্যা ৬টা থেকে রাত ৯টা পর্যন্ত।"
+      ],
+      "section": "doctor",
+      "source": "hospital poster supplied 2026-12-15; consultant line supplied by MD 2026-12-15",
+      "status": "active",
+      "verificationNote": "Poster-approved for preview; consultant line supplied by MD 2026-12-15; final hospital confirmation required before live launch."
+    },
+    {
+      "affiliation_bn": null,
+      "bmdc_bn": "বিএমডিসি রেজি: নং- এ-৭৬২২৩",
+      "hospital_bn": "চট্টগ্রাম গ্রামীণ চক্ষু হাসপাতাল",
+      "id": "sharmin-aktar",
+      "name_bn": "ডাঃ শারমিন আক্তার",
+      "photo": null,
+      "photoStatus": "pending-official-photo-and-consent",
+      "published": true,
+      "qualifications_bn": [
+        "এমবিবিএস, পিজিটি (চক্ষু)"
+      ],
+      "role_bn": "সিনিয়র মেডিকেল অফিসার",
+      "scheduleStatus": "poster",
+      "schedules_bn": [
+        "প্রতি শনি ও বৃহস্পতিবার সন্ধ্যা ৬টা থেকে রাত ৮.৩০ মিঃ পর্যন্ত"
+      ],
+      "section": "doctor",
+      "source": "hospital poster supplied 2026-12-15",
+      "status": "active",
+      "verificationNote": "Poster-approved for preview; final hospital confirmation required before live launch."
+    },
+    {
+      "affiliation_bn": "বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয়",
+      "bmdc_bn": "বিএমডিসি রেজি নং- এ-১১৩১৪৬",
+      "hospital_bn": "চট্টগ্রাম গ্রামীণ চক্ষু হাসপাতাল",
+      "id": "jannatul-ferdous",
+      "name_bn": "ডাঃ জান্নাতুল ফেরদৌস",
+      "photo": null,
+      "photoStatus": "pending-official-photo-and-consent",
+      "published": true,
+      "qualifications_bn": [
+        "এমবিবিএস, পিজিটি (চক্ষু)"
+      ],
+      "role_bn": "চক্ষু বিশেষজ্ঞ",
+      "scheduleStatus": "poster",
+      "schedules_bn": [
+        "প্রতি শনিবার সকাল ১০টা থেকে দুপুর ২টা।"
+      ],
+      "section": "doctor",
+      "source": "hospital poster supplied 2026-12-15",
+      "status": "active",
+      "verificationNote": "Poster-approved for preview; final hospital confirmation required before live launch."
+    },
+    {
+      "affiliation_bn": "চট্টগ্রাম মেডিকেল কলেজ",
+      "bmdc_bn": "বিএমডিসি রেজি: নং- এ-৭৫২৯৫",
+      "hospital_bn": "চট্টগ্রাম গ্রামীণ চক্ষু হাসপাতাল",
+      "id": "omar-faruk",
+      "name_bn": "ডাঃ ওমর ফারুক",
+      "photo": null,
+      "photoStatus": "pending-official-photo-and-consent",
+      "published": true,
+      "qualifications_bn": [
+        "এমবিবিএস (সি.ইউ), পিজিটি (চক্ষু)",
+        "এমপি এইচ"
+      ],
+      "role_bn": null,
+      "scheduleStatus": "not-on-poster-pending-confirmation",
+      "schedules_bn": [],
+      "section": "doctor",
+      "source": "hospital poster supplied 2026-12-15",
+      "status": "active",
+      "verificationNote": "Poster-approved for preview; final hospital confirmation required before live launch."
+    },
+    {
+      "affiliation_bn": "চেয়ারম্যান ও বিভাগীয় প্রধান, কমিউনিটি অফথালমোলজি, বিএসএমএমইউ, ঢাকা",
+      "bmdc_bn": null,
+      "hospital_bn": null,
+      "id": "mohammad-shawkat-kabir",
+      "name_bn": "অধ্যাপক ডাঃ মোহাম্মদ শওকত কবির",
+      "photo": null,
+      "photoStatus": "pending-official-photo-and-consent",
+      "published": true,
+      "qualifications_bn": [
+        "এমবিবিএস, ডিও (ঢিইউ), এমএস (বিএসএমএমইউ)"
+      ],
+      "role_bn": "উপদেষ্টা",
+      "scheduleStatus": "not-applicable",
+      "schedules_bn": [],
+      "section": "advisor",
+      "source": "hospital poster supplied 2026-12-15",
+      "status": "active",
+      "verificationNote": "Poster-approved for preview; final hospital confirmation required before live launch."
+    }
+  ],
+  "gallery": [
+    {
+      "alt": "চট্টগ্রাম গ্রামীণ চক্ষু হাসপাতাল এন্ড ফ্যাকো সেন্টারের ভবন ও সাইনবোর্ড",
+      "consentDocumented": false,
+      "note": "Building/signboard crop from supplied poster; confirm before live launch.",
+      "published": true,
+      "src": "assets/images/hospital-building.jpg",
+      "verificationStatus": "supplied-asset-preview"
+    },
+    {
+      "alt": "হাসপাতালের লোগো — CGCH",
+      "consentDocumented": false,
+      "note": "CGCH logo supplied by DARK IBRAHIM.",
+      "published": true,
+      "src": "assets/images/hospital-logo.jpg",
+      "verificationStatus": "supplied-asset-preview"
+    },
+    {
+      "alt": "অপারেশন থিয়েটারে চোখের অপারেশন চলছে",
+      "caption_bn": "অপারেশন থিয়েটারে চোখের অপারেশন",
+      "consentDocumented": false,
+      "note": "Operation theatre photo supplied by DARK IBRAHIM 2026-12-15. No surgeon/staff/patient named. Final patient/staff consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/operation-theatre-1.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "অপারেশন থিয়েটারে চোখের অপারেশন চলছে",
+      "caption_bn": "অপারেশন থিয়েটারে চোখের অপারেশন",
+      "consentDocumented": false,
+      "note": "Operation theatre photo supplied by DARK IBRAHIM 2026-12-15. No surgeon/staff/patient named. Final patient/staff consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/operation-theatre-2.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "অপারেশন থিয়েটারে চোখের অপারেশন চলছে",
+      "caption_bn": "অপারেশন থিয়েটারে চোখের অপারেশন",
+      "consentDocumented": false,
+      "note": "Operation theatre photo supplied by DARK IBRAHIM 2026-12-15. No surgeon/staff/patient named. Final patient/staff consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/operation-theatre-3.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "অপারেশন থিয়েটারে চোখের অপারেশন চলছে",
+      "caption_bn": "অপারেশন থিয়েটারে চোখের অপারেশন",
+      "consentDocumented": false,
+      "note": "Operation theatre photo supplied by DARK IBRAHIM 2026-12-15. No surgeon/staff/patient named. Final patient/staff consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/operation-theatre-4.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের চশমা ও ওষুধের অংশ",
+      "caption_bn": "চশমা ও ওষুধের অংশ",
+      "consentDocumented": false,
+      "note": "Optical/glasses and medicine section photo supplied by DARK IBRAHIM 2026-12-15. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/optical-medicine.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালে রোগীদের অপেক্ষার জায়গা",
+      "caption_bn": "রোগীদের অপেক্ষার জায়গা",
+      "consentDocumented": false,
+      "note": "Hospital waiting area photo supplied by DARK IBRAHIM 2026-12-15. No patient/staff named. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/waiting-area.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের চোখ পরীক্ষার যন্ত্র",
+      "caption_bn": "চোখ পরীক্ষার যন্ত্র",
+      "consentDocumented": false,
+      "note": "Eye examination equipment photo supplied by DARK IBRAHIM 2026-12-15. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/examination-equipment.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের ডাক্তারের চেম্বার",
+      "caption_bn": "ডাক্তারের চেম্বার",
+      "consentDocumented": false,
+      "note": "Doctor chamber photo supplied by DARK IBRAHIM 2026-12-15. Near-duplicate second copy (9152_13_yh7e.jpg) skipped, included once only. No doctor named. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/doctor-chamber.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের চোখ পরীক্ষার কক্ষ",
+      "caption_bn": "চোখ পরীক্ষার কক্ষ",
+      "consentDocumented": false,
+      "note": "Eye examination room photo supplied by DARK IBRAHIM 2026-12-15. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/examination-room.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের লেন্স পরীক্ষার সরঞ্জাম",
+      "caption_bn": "লেন্স পরীক্ষার সরঞ্জাম",
+      "consentDocumented": false,
+      "note": "Trial lens equipment photo supplied by DARK IBRAHIM 2026-12-15. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/trial-lens.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের চোখ পরীক্ষার কক্ষের প্রশস্ত দৃশ্য",
+      "caption_bn": "চোখ পরীক্ষার কক্ষ",
+      "consentDocumented": false,
+      "note": "Wide eye examination room photo supplied by DARK IBRAHIM 2026-12-15. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/examination-room-wide.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "অপারেশন থিয়েটারের মাইক্রোস্কোপ ও ফ্যাকো মেশিন",
+      "caption_bn": "অপারেশন থিয়েটারের যন্ত্র",
+      "consentDocumented": false,
+      "note": "Privacy crop: source 1204x1600 cropped to upper 1204x840 (microscope/phaco machine only), optimized output 900x628. Patient and face are completely out of frame; verified visually. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/operation-theatre-equipment.jpg",
+      "verificationStatus": "supplied-by-md-privacy-cropped-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের অফিস কক্ষ",
+      "caption_bn": "অফিস কক্ষ",
+      "consentDocumented": false,
+      "note": "Office room photo supplied by DARK IBRAHIM 2026-12-15. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/office-room.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের রিসেপশন",
+      "caption_bn": "রিসেপশন",
+      "consentDocumented": false,
+      "note": "Reception desk photo supplied by DARK IBRAHIM 2026-12-15. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/reception.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালে যন্ত্র দিয়ে রোগীর চোখ পরীক্ষা করা হচ্ছে",
+      "caption_bn": "চোখ পরীক্ষা",
+      "consentDocumented": false,
+      "note": "Slit-lamp eye examination photo supplied by DARK IBRAHIM 2026-12-15. Patient/staff faces visible; no person named. Final patient/staff consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/eye-examination-1.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালে যন্ত্র দিয়ে রোগীর চোখ পরীক্ষা করা হচ্ছে",
+      "caption_bn": "চোখ পরীক্ষা",
+      "consentDocumented": false,
+      "note": "Slit-lamp eye examination photo supplied by DARK IBRAHIM 2026-12-15. Patient/staff faces visible; no person named. Final patient/staff consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/eye-examination-2.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের রিসেপশন ও রোগীদের অপেক্ষার জায়গা",
+      "caption_bn": "রিসেপশন ও অপেক্ষার জায়গা",
+      "consentDocumented": false,
+      "note": "Reception and waiting area photo supplied by DARK IBRAHIM 2026-12-15. Patient/staff faces visible; no person named. Final patient/staff consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/reception-waiting.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালে রোগীদের অপেক্ষার জায়গা",
+      "caption_bn": "অপেক্ষার জায়গা",
+      "consentDocumented": false,
+      "note": "Waiting room photo supplied by DARK IBRAHIM 2026-12-15. Patient faces visible; no person named. Final patient/staff consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/waiting-room.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "হাসপাতালের নাম, লোগো ও ভবনসহ পরিচিতি ব্যানার",
+      "caption_bn": "হাসপাতালের পরিচিতি",
+      "consentDocumented": false,
+      "note": "CGCH introduction banner collage supplied by DARK IBRAHIM 2026-12-15; added on MD instruction. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/hospital-introduction.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    },
+    {
+      "alt": "রাস্তা থেকে দেখা হাসপাতাল ভবন ও সাইনবোর্ড",
+      "caption_bn": "হাসপাতাল ভবন",
+      "consentDocumented": false,
+      "note": "Hospital building exterior photo supplied by DARK IBRAHIM 2026-12-15. Final consent confirmation required before live launch.",
+      "published": true,
+      "src": "assets/images/gallery/hospital-building-exterior.jpg",
+      "verificationStatus": "supplied-by-md-pending-final-consent"
+    }
+  ],
+  "gallerySchema": {
+    "alt": "descriptive alt text",
+    "consentDocumented": false,
+    "published": false,
+    "src": "path",
+    "verificationStatus": "pending | verified"
+  },
+  "hospital": {
+    "address": "Shah Amanat Tower, Medimax 3rd Floor, Beside First Security Islami Bank, Kaptai Road Matha, Mohora, Chandgaon, Chattogram, Bangladesh.",
+    "addressSource": "Confirmed address supplied by DARK IBRAHIM 2026-12-15 (Bengali exact + English secondary)",
+    "addressVerificationNote": "Road name confirmed as কাপ্তাই / Kaptai by DARK IBRAHIM 2026-12-15; earlier Kachai spelling superseded.",
+    "address_bn": "শাহ আমানত টাওয়ার, মেডিম্যাক্স-এর তৃতীয় তলা, ফাস্ট সিকিউরিটি ইসলামী ব্যাংকের পাশে, কাপ্তাই রাস্তার মাথা, মোহড়া, চাঁদগাঁও, চট্টগ্রাম।",
+    "address_en": "Shah Amanat Tower, Medimax 3rd Floor, Beside First Security Islami Bank, Kaptai Road Matha, Mohora, Chandgaon, Chattogram, Bangladesh.",
+    "buildingImage": "assets/images/hospital-building.jpg",
+    "buildingImageSource": "Cropped from hospital poster supplied 2026-12-15 (building/signboard portion only; star, QR and contact strip excluded)",
+    "email": null,
+    "facebookPage": "https://www.facebook.com/share/1CL6um2mdF/",
+    "facebookPageSource": "Hospital Facebook page supplied by DARK IBRAHIM 2026-12-15",
+    "facebookPageVerificationStatus": "supplied-by-md",
+    "googleMapsSource": "Google Maps link supplied by DARK IBRAHIM 2026-12-15",
+    "googleMapsUrl": "https://maps.app.goo.gl/Q5wG8CqjWwc3pGCN9?g_st=aw",
+    "logo": "assets/images/hospital-logo.jpg",
+    "logoMark": "assets/images/hospital-logo-mark.jpg",
+    "logoSource": "CGCH hospital logo supplied by DARK IBRAHIM 2026-12-15; trimmed/cropped only, not redrawn or recolored",
+    "manager": {
+      "name": "Nazim",
+      "name_bn": "নাজিম",
+      "note": "Voice-call contact; not stated as WhatsApp, do not label as WhatsApp.",
+      "phone": "01860090951",
+      "phoneDisplay": "01860-090951",
+      "role_bn": "ম্যানেজার",
+      "source": "Manager name and mobile number supplied and confirmed by DARK IBRAHIM 2026-12-15",
+      "telUrl": "tel:+8801860090951",
+      "verificationStatus": "confirmed-by-md"
+    },
+    "mapUrl": "https://maps.app.goo.gl/Q5wG8CqjWwc3pGCN9?g_st=aw",
+    "name": "Chittagong Rural Eye Hospital & Phaco Center",
+    "nameBnSource": "hospital poster supplied 2026-12-15, confirmed by DARK IBRAHIM",
+    "nameVerificationStatus": "pending",
+    "name_bn": "চট্টগ্রাম গ্রামীণ চক্ষু হাসপাতাল এন্ড ফ্যাকো সেন্টার",
+    "openingHours": null,
+    "phone": "01978440607",
+    "phoneDisplay": [
+      "01978-440607",
+      "01729-440070"
+    ],
+    "phoneNumbers": [
+      "01978440607",
+      "01729440070"
+    ],
+    "phoneSource": "Hospital call numbers confirmed by DARK IBRAHIM 2026-12-15; 01618-834235 remains WhatsApp",
+    "phoneTelUrls": [
+      "tel:+8801978440607",
+      "tel:+8801729440070"
+    ],
+    "verificationStatus": "pending",
+    "whatsapp": "01618834235",
+    "whatsappDisplay": "01618-834235",
+    "whatsappSource": "Hospital WhatsApp number supplied and confirmed by DARK IBRAHIM 2026-12-15",
+    "whatsappUrl": "https://wa.me/8801618834235",
+    "whatsappVerificationStatus": "confirmed-by-md"
+  },
+  "operations": [
+    {
+      "id": "phaco-operation",
+      "published": true,
+      "source": "Operation list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "ফ্যাকো অপারেশন",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "sics-operation",
+      "published": true,
+      "source": "Operation list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "এস আই সি এস অপারেশন",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "dcr-operation",
+      "published": true,
+      "source": "Operation list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "ডিসিআর অপারেশন",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "dct-operation",
+      "published": true,
+      "source": "Operation list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "ডিসিটি অপারেশন",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "chalazion-operation",
+      "published": true,
+      "source": "Operation list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "ক্যালাজিয়ন অপারেশন",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "biopsy",
+      "published": true,
+      "source": "Operation list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "বায়োপসি",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "ptosis-operation",
+      "published": true,
+      "source": "Operation list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "ঝুলে যাওয়া চোখের পাতার অপারেশন",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "id": "artificial-eye",
+      "published": true,
+      "source": "Operation list supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title_bn": "পাথরের চোখ লাগানো হয়",
+      "verificationStatus": "supplied-by-md"
+    }
+  ],
+  "scheduleSchema": {
+    "day": "string (verified)",
+    "doctorId": "string",
+    "endTime": "HH:MM (verified)",
+    "published": false,
+    "startTime": "HH:MM (verified)",
+    "verificationStatus": "pending | verified"
+  },
+  "schedules": [
+    {
+      "doctorId": "rafayet-hossain",
+      "schedules_bn": [
+        "প্রতি শুক্রবার সন্ধ্যা ৬টা থেকে রাত ৯টা পর্যন্ত।",
+        "মঙ্গলবার সন্ধ্যা ৬টা থেকে রাত ৯টা পর্যন্ত।"
+      ],
+      "source": "hospital poster supplied 2026-12-15",
+      "status": "active"
+    },
+    {
+      "doctorId": "shafiqul-islam",
+      "schedules_bn": [
+        "প্রতি শুক্রবার সকাল ১০টা - দুপুর ২টা পর্যন্ত।",
+        "সোমবার সন্ধ্যা ৬টা থেকে রাত ৯টা পর্যন্ত।"
+      ],
+      "source": "hospital poster supplied 2026-12-15",
+      "status": "active"
+    },
+    {
+      "doctorId": "sharmin-aktar",
+      "schedules_bn": [
+        "প্রতি শনি ও বৃহস্পতিবার সন্ধ্যা ৬টা থেকে রাত ৮.৩০ মিঃ পর্যন্ত"
+      ],
+      "source": "hospital poster supplied 2026-12-15",
+      "status": "active"
+    },
+    {
+      "doctorId": "jannatul-ferdous",
+      "schedules_bn": [
+        "প্রতি শনিবার সকাল ১০টা থেকে দুপুর ২টা।"
+      ],
+      "source": "hospital poster supplied 2026-12-15",
+      "status": "active"
+    },
+    {
+      "doctorId": "omar-faruk",
+      "schedules_bn": [],
+      "source": "hospital poster supplied 2026-12-15",
+      "status": "pending-confirmation"
+    }
+  ],
+  "services": [
+    {
+      "description": null,
+      "id": "eye-examination",
+      "published": true,
+      "title": "Eye Examination",
+      "title_bn": "চোখ পরীক্ষা",
+      "verificationStatus": "supplied-asset-preview"
+    },
+    {
+      "description": null,
+      "id": "phaco-center",
+      "published": true,
+      "title": "Phaco Center",
+      "title_bn": "ফ্যাকো সেন্টার",
+      "verificationStatus": "supplied-asset-preview"
+    },
+    {
+      "description": null,
+      "id": "operation-theatre",
+      "published": true,
+      "title": "Operation Theatre",
+      "title_bn": "অপারেশন থিয়েটার",
+      "verificationStatus": "supplied-asset-preview"
+    },
+    {
+      "description": null,
+      "description_bn": "ডাক্তারের পরামর্শ অনুযায়ী চশমা ও ঔষধ পাওয়া যায়।",
+      "id": "optical-medicine",
+      "published": true,
+      "source": "Card text supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title": "Glasses and Medicine Section",
+      "title_bn": "চশমা ও ওষুধের অংশ",
+      "verificationStatus": "supplied-by-md"
+    },
+    {
+      "description": null,
+      "id": "eye-power-test",
+      "published": true,
+      "source": "Service supplied by DARK IBRAHIM 2026-12-15; Bengali only on public site",
+      "title": "Eye Power Test",
+      "title_bn": "চোখের পাওয়ার নির্ণয় করা হয়",
+      "verificationStatus": "supplied-by-md"
+    }
+  ]
+}
