@@ -1,0 +1,7 @@
+# Chittagong Rural Eye Hospital & Phaco Center
+# Website Developed By DARK IBRAHIM
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://ibrahim-web-studio.github.io/chittagong-rural-eye-hospital/sitemap.xml
